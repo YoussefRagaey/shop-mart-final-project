@@ -15,7 +15,7 @@ export default async function Productid({ params }: { params: { id: string } }) 
   return <>
     <div className='flex justify-center items-center my-4'>
         <Card className='flex'>
-    <div className='flex items-center'>
+    <div className='flex flex-col sm:flex-row items-center'>
         <div className=''>
         <Productslider images={data.images} title={data.title}/>
         
