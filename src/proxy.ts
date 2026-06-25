@@ -2,7 +2,7 @@ import { getToken } from "next-auth/jwt";
 import { NextRequest, NextResponse } from "next/server";
 
 const protectedpages=["/cart","/profile","/wishlist","/allorders","/changepassword"]
-const authpages=["/cart","/profile","/wishlist","/allorders","/changepassword"]
+const authpages=["/login","/register"] //add login and register pages then remove rest pages
 export default async function proxy(req:NextRequest){
     const token=await getToken({req})
     if (protectedpages.includes(req.nextUrl.pathname)) {
